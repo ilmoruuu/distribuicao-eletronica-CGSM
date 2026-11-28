@@ -11,10 +11,10 @@
 [ext_resource type="Texture2D" uid="uid://cyp1pdna6s522" path="res://assets/components/deslizar-o-dedo.png" id="8_lqft4"]
 [ext_resource type="Texture2D" uid="uid://ij5hv4b5iqh2" path="res://assets/components/eletron.png" id="10_vv7gh"]
 
-[sub_resource type="LabelSettings" id="LabelSettings_uyiud"]
+[sub_resource type="LabelSettings" id="LabelSettings_sb3l3"]
 font = ExtResource("2_pypxr")
-font_size = 40
-font_color = Color(0.4117647, 0.67058825, 0.28235295, 1)
+font_size = 96
+font_color = Color(0, 0, 0, 1)
 
 [sub_resource type="LabelSettings" id="LabelSettings_dqn4m"]
 font = ExtResource("3_5oo6n")
@@ -25,18 +25,23 @@ font = ExtResource("3_5oo6n")
 font_size = 20
 font_color = Color(0, 0, 0, 1)
 
+[sub_resource type="LabelSettings" id="LabelSettings_uyiud"]
+font = ExtResource("2_pypxr")
+font_size = 40
+font_color = Color(0.4117647, 0.67058825, 0.28235295, 1)
+
 [node name="Página3" type="Node2D" unique_id=930608614]
 script = ExtResource("1_dqn4m")
 
 [node name="PaginaBase" parent="." unique_id=1789224818 instance=ExtResource("1_27i7u")]
 
-[node name="Label" type="Label" parent="PaginaBase" unique_id=1695989514]
+[node name="Label" type="Label" parent="PaginaBase" unique_id=1138018863]
 offset_left = 35.0
 offset_top = 39.0
 offset_right = 358.0
 offset_bottom = 136.0
 text = "O átomo"
-label_settings = SubResource("LabelSettings_uyiud")
+label_settings = SubResource("LabelSettings_sb3l3")
 
 [node name="Label5" type="Label" parent="PaginaBase" unique_id=1709807903]
 offset_left = 597.0
