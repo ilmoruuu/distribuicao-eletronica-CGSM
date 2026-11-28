@@ -1,8 +1,10 @@
+
 extends Node2D
 
 @onready var nucleo: Sprite2D = $Sprite2D2
 @onready var eletrosfera: Sprite2D = $Sprite2D3
 @onready var camadas: Sprite2D = $Sprite2D4
+@onready var eletrons: Node2D = $Node2D
 
 @export var distancia_arraste: float = 250.0
 @export var intensidade_vibracao: float = 3.0
@@ -12,6 +14,7 @@ var posicao_original: Vector2
 var arrastando := false
 var interacao_concluida := false
 var posicao_inicial_mouse: Vector2
+var posicao_atual: Vector2
 
 var tween_vibracao: Tween
 
@@ -21,9 +24,11 @@ func _ready() -> void:
 
 	eletrosfera.modulate.a = 0.0
 	camadas.modulate.a = 0.0
+	eletrons.modulate.a = 0.0
 
 	eletrosfera.visible = true
 	camadas.visible = true
+	eletrons.visible = true
 
 	iniciar_vibracao()
 
@@ -72,6 +77,10 @@ func _input(event: InputEvent) -> void:
 		else:
 			arrastando = false
 
+	if event is InputEventScreenDrag:
+		if arrastando:
+			posicao_atual = event.position
+
 	if event is InputEventMouseButton:
 		if event.button_index == MOUSE_BUTTON_LEFT:
 			if event.pressed:
@@ -83,10 +92,12 @@ func _input(event: InputEvent) -> void:
 			else:
 				arrastando = false
 
+	if event is InputEventMouseMotion:
+		if arrastando:
+			posicao_atual = event.position
+
 
 func atualizar_arraste() -> void:
-	var posicao_atual: Vector2 = get_global_mouse_position()
-
 	var deslocamento: float = posicao_atual.x - posicao_inicial_mouse.x
 
 	var progresso: float = clamp(
@@ -97,6 +108,7 @@ func atualizar_arraste() -> void:
 
 	eletrosfera.modulate.a = progresso
 	camadas.modulate.a = progresso
+	eletrons.modulate.a = progresso
 
 	if progresso >= 1.0:
 		finalizar_interacao()
@@ -127,6 +139,13 @@ func finalizar_interacao() -> void:
 
 	tween.parallel().tween_property(
 		camadas,
+		"modulate:a",
+		1.0,
+		0.3
+	)
+
+	tween.parallel().tween_property(
+		eletrons,
 		"modulate:a",
 		1.0,
 		0.3

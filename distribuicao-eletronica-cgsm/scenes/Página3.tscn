@@ -9,11 +9,12 @@
 [ext_resource type="Texture2D" uid="uid://bp58df4melkgg" path="res://assets/components/eletrosfera.png" id="6_lqft4"]
 [ext_resource type="Texture2D" uid="uid://fymoscpj8mwv" path="res://assets/components/Camadas.png" id="7_dqn4m"]
 [ext_resource type="Texture2D" uid="uid://cyp1pdna6s522" path="res://assets/components/deslizar-o-dedo.png" id="8_lqft4"]
+[ext_resource type="Texture2D" uid="uid://ij5hv4b5iqh2" path="res://assets/components/eletron.png" id="10_vv7gh"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_uyiud"]
 font = ExtResource("2_pypxr")
-font_size = 96
-font_color = Color(0, 0, 0, 1)
+font_size = 40
+font_color = Color(0.4117647, 0.67058825, 0.28235295, 1)
 
 [sub_resource type="LabelSettings" id="LabelSettings_dqn4m"]
 font = ExtResource("3_5oo6n")
@@ -64,7 +65,7 @@ offset_left = 45.0
 offset_top = 552.0
 offset_right = 723.0
 offset_bottom = 672.0
-text = "Vamos conhecer cada camada! Arraste o dedo nos orbitais do átomo!"
+text = "Vamos conhecer cada camada! Arraste o dedo para direita e veja-as!"
 label_settings = SubResource("LabelSettings_5oo6n")
 horizontal_alignment = 3
 autowrap_mode = 2
@@ -108,3 +109,96 @@ scale = Vector2(0.14453125, 0.14453125)
 texture = ExtResource("8_lqft4")
 centered = false
 offset = Vector2(179, 585)
+
+[node name="Node2D" type="Node2D" parent="." unique_id=2075823252]
+
+[node name="Label6" type="Label" parent="Node2D" unique_id=149213057]
+offset_left = 254.0
+offset_top = 698.0
+offset_right = 294.0
+offset_bottom = 739.0
+text = "x2"
+label_settings = SubResource("LabelSettings_uyiud")
+
+[node name="Label7" type="Label" parent="Node2D" unique_id=1631243480]
+offset_left = 298.0
+offset_top = 747.0
+offset_right = 338.0
+offset_bottom = 788.0
+text = "x8"
+label_settings = SubResource("LabelSettings_uyiud")
+
+[node name="Label8" type="Label" parent="Node2D" unique_id=2091875359]
+offset_left = 360.0
+offset_top = 694.0
+offset_right = 400.0
+offset_bottom = 735.0
+text = "x18"
+label_settings = SubResource("LabelSettings_uyiud")
+
+[node name="Label9" type="Label" parent="Node2D" unique_id=1849652104]
+offset_left = 421.0
+offset_top = 745.0
+offset_right = 461.0
+offset_bottom = 786.0
+text = "x32"
+label_settings = SubResource("LabelSettings_uyiud")
+
+[node name="Label10" type="Label" parent="Node2D" unique_id=1103233628]
+offset_left = 490.0
+offset_top = 694.0
+offset_right = 530.0
+offset_bottom = 735.0
+text = "x32"
+label_settings = SubResource("LabelSettings_uyiud")
+
+[node name="Label11" type="Label" parent="Node2D" unique_id=291477945]
+offset_left = 569.0
+offset_top = 748.0
+offset_right = 609.0
+offset_bottom = 789.0
+text = "x18"
+label_settings = SubResource("LabelSettings_uyiud")
+
+[node name="Label12" type="Label" parent="Node2D" unique_id=420454876]
+offset_left = 648.0
+offset_top = 695.0
+offset_right = 688.0
+offset_bottom = 736.0
+text = "x8"
+label_settings = SubResource("LabelSettings_uyiud")
+
+[node name="Sprite2D" type="Sprite2D" parent="Node2D" unique_id=493051951]
+position = Vector2(273, 742.99994)
+scale = Vector2(0.06388892, 0.06388892)
+texture = ExtResource("10_vv7gh")
+
+[node name="Sprite2D2" type="Sprite2D" parent="Node2D" unique_id=2068462643]
+position = Vector2(315, 743)
+scale = Vector2(0.06388892, 0.06388892)
+texture = ExtResource("10_vv7gh")
+
+[node name="Sprite2D3" type="Sprite2D" parent="Node2D" unique_id=1958855955]
+position = Vector2(377, 743)
+scale = Vector2(0.06388892, 0.06388892)
+texture = ExtResource("10_vv7gh")
+
+[node name="Sprite2D4" type="Sprite2D" parent="Node2D" unique_id=651715340]
+position = Vector2(438, 743)
+scale = Vector2(0.06388892, 0.06388892)
+texture = ExtResource("10_vv7gh")
+
+[node name="Sprite2D5" type="Sprite2D" parent="Node2D" unique_id=739872794]
+position = Vector2(510, 743)
+scale = Vector2(0.06388892, 0.06388892)
+texture = ExtResource("10_vv7gh")
+
+[node name="Sprite2D6" type="Sprite2D" parent="Node2D" unique_id=340672615]
+position = Vector2(585, 743)
+scale = Vector2(0.06388892, 0.06388892)
+texture = ExtResource("10_vv7gh")
+
+[node name="Sprite2D7" type="Sprite2D" parent="Node2D" unique_id=1617170623]
+position = Vector2(665, 743)
+scale = Vector2(0.06388892, 0.06388892)
+texture = ExtResource("10_vv7gh")
