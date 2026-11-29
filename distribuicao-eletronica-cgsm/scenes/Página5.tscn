@@ -1,7 +1,79 @@
 [gd_scene format=3 uid="uid://chsnxapy7k7i7"]
 
 [ext_resource type="PackedScene" uid="uid://dx52eislpqmy7" path="res://entities/PaginaBase.tscn" id="1_xxji0"]
+[ext_resource type="FontFile" uid="uid://baej48sjobnwb" path="res://assets/fonts/Jersey25-Regular.ttf" id="2_6ym3a"]
+[ext_resource type="FontFile" uid="uid://b64b1xyj42ae2" path="res://assets/fonts/GoogleSansCode-VariableFont_MONO,wght.ttf" id="3_nljm5"]
+[ext_resource type="FontFile" uid="uid://bwssawy1m80ap" path="res://assets/fonts/GoogleSansCode-Italic-VariableFont_MONO,wght.ttf" id="4_gy4un"]
+[ext_resource type="Texture2D" uid="uid://ceb6nojiqjuc0" path="res://assets/components/dica.svg" id="5_27527"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_ud2me"]
+font = ExtResource("2_6ym3a")
+font_size = 96
+font_color = Color(0, 0, 0, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_0hx70"]
+font = ExtResource("3_nljm5")
+font_size = 20
+font_color = Color(0, 0, 0, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_rwmhc"]
+font = ExtResource("4_gy4un")
+font_size = 12
+font_color = Color(0, 0, 0, 1)
 
 [node name="Página5" type="Node2D" unique_id=930608614]
 
 [node name="PaginaBase" parent="." unique_id=1789224818 instance=ExtResource("1_xxji0")]
+
+[node name="Label" type="Label" parent="PaginaBase" unique_id=1095365700]
+offset_left = 35.0
+offset_top = 39.0
+offset_right = 471.0
+offset_bottom = 136.0
+text = "Elétrons"
+label_settings = SubResource("LabelSettings_ud2me")
+
+[node name="Label2" type="Label" parent="PaginaBase" unique_id=487737558]
+custom_minimum_size = Vector2(678, 120)
+offset_left = 53.0
+offset_top = 181.0
+offset_right = 731.0
+offset_bottom = 301.0
+text = "  Portanto, a distribuição dos elétrons de qualquer átomo segue  a seguinte ordem crescente de energia:
+
+"
+label_settings = SubResource("LabelSettings_0hx70")
+horizontal_alignment = 3
+autowrap_mode = 2
+justification_flags = 162
+
+[node name="Label4" type="Label" parent="PaginaBase" unique_id=1610841352]
+offset_left = 320.0
+offset_top = 347.0
+offset_right = 720.0
+offset_bottom = 547.0
+text = "  Para fixar bem o conteúdo e não restar nenhuma dúvida, preparamos uma explicação rápida em vídeo para você.
+
+  Toque no vídeo abaixo e assista à videoaula!"
+label_settings = SubResource("LabelSettings_0hx70")
+horizontal_alignment = 3
+autowrap_mode = 2
+justification_flags = 162
+
+[node name="Label3" type="Label" parent="PaginaBase" unique_id=268618856]
+custom_minimum_size = Vector2(678, 120)
+offset_left = 53.0
+offset_top = 263.0
+offset_right = 731.0
+offset_bottom = 383.0
+text = "1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d¹⁰ 4p⁶ 5s² 4d¹⁰ 5p⁶ 6s² 4f¹⁴ 5d¹⁰ 6p⁶ 7s² 5f¹⁴ 6d¹⁰ 7p⁶"
+label_settings = SubResource("LabelSettings_rwmhc")
+horizontal_alignment = 3
+autowrap_mode = 2
+justification_flags = 162
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1718994444]
+position = Vector2(-2.2737368e-13, 235)
+scale = Vector2(1.192691, 1.1926911)
+texture = ExtResource("5_27527")
+centered = false
