@@ -8,6 +8,7 @@
 [ext_resource type="Texture2D" uid="uid://bgcb58gmgykk2" path="res://assets/components/oxygen-21.svg" id="5_sb3l3"]
 [ext_resource type="Texture2D" uid="uid://cxglpvreyvmfm" path="res://assets/components/linus.png" id="7_v8tdg"]
 [ext_resource type="Texture2D" uid="uid://ij5hv4b5iqh2" path="res://assets/components/eletron.png" id="8_np5p6"]
+[ext_resource type="Texture2D" uid="uid://cu0pstkudthxt" path="res://assets/components/agitar.png" id="9_np5p6"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_sb3l3"]
 font = ExtResource("2_3u5xa")
@@ -124,3 +125,9 @@ text = "1s² 2s² 2p⁴
 (Z = 8)"
 label_settings = SubResource("LabelSettings_v8tdg")
 horizontal_alignment = 1
+
+[node name="Sprite2D5" type="Sprite2D" parent="." unique_id=130015168]
+position = Vector2(683, 717.99994)
+rotation = -0.13962634
+scale = Vector2(0.5525097, 0.5525097)
+texture = ExtResource("9_np5p6")
