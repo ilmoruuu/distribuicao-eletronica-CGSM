@@ -76,7 +76,7 @@ offset_left = 597.0
 offset_top = 55.0
 offset_right = 712.0
 offset_bottom = 86.0
-text = "Página 1"
+text = "Página 2"
 label_settings = SubResource("LabelSettings_alf3y")
 vertical_alignment = 2
 
