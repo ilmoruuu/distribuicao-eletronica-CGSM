@@ -5,6 +5,7 @@
 [ext_resource type="FontFile" uid="uid://b64b1xyj42ae2" path="res://assets/fonts/GoogleSansCode-VariableFont_MONO,wght.ttf" id="3_nljm5"]
 [ext_resource type="FontFile" uid="uid://bwssawy1m80ap" path="res://assets/fonts/GoogleSansCode-Italic-VariableFont_MONO,wght.ttf" id="4_gy4un"]
 [ext_resource type="Texture2D" uid="uid://ceb6nojiqjuc0" path="res://assets/components/dica.svg" id="5_27527"]
+[ext_resource type="PackedScene" uid="uid://dlfhoxhfr7m4r" path="res://entities/VideoAula.tscn" id="6_gy4un"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_ud2me"]
 font = ExtResource("2_6ym3a")
@@ -90,3 +91,6 @@ position = Vector2(-2.2737368e-13, 235)
 scale = Vector2(1.192691, 1.1926911)
 texture = ExtResource("5_27527")
 centered = false
+
+[node name="VideoAula" parent="." unique_id=502230211 instance=ExtResource("6_gy4un")]
+position = Vector2(131, 586)
