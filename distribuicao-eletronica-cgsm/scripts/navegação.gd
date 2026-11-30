@@ -8,8 +8,9 @@ const PAGINAS: Array[String] = [
 	"res://scenes/Página4.tscn",
 	"res://scenes/Página5.tscn",
 	"res://scenes/Referências.tscn",
-	"res://scenes/Contracapa.tscn"
+	"res://scenes/ContraCapa.tscn"
 ]
+
 
 func _ready() -> void:
 	var cena_atual := get_tree().current_scene.scene_file_path.get_file()
@@ -17,13 +18,41 @@ func _ready() -> void:
 	if cena_atual == "Capa.tscn":
 		$Button.pressed.connect(proxima_pagina)
 
-	elif cena_atual == "Contracapa.tscn":
+	elif cena_atual == "ContraCapa.tscn":
 		$Button.pressed.connect(voltar_inicio)
 		$Button2.pressed.connect(pagina_anterior)
 
 	else:
 		$Button.pressed.connect(proxima_pagina)
 		$Button2.pressed.connect(pagina_anterior)
+
+	# Configura o botão de narração, caso exista.
+	if has_node("Button3"):
+		$Button3.pressed.connect(alternar_narracao)
+		atualizar_botao()
+
+	# Inicia a narração da página atual.
+	var indice := _obter_indice_atual()
+	Narracao.tocar(indice)
+
+
+func alternar_narracao() -> void:
+	Narracao.alternar()
+
+	atualizar_botao()
+
+	if Narracao.narracao_ativada:
+		Narracao.tocar(_obter_indice_atual())
+
+
+func atualizar_botao() -> void:
+	if not has_node("Button3"):
+		return
+
+	if Narracao.narracao_ativada:
+		$Button3.modulate.a = 1.0
+	else:
+		$Button3.modulate.a = 0.35
 
 
 func proxima_pagina() -> void:
