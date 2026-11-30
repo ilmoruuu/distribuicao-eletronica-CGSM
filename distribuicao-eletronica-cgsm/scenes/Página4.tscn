@@ -1,0 +1,126 @@
+[gd_scene format=3 uid="uid://crru00o310loj"]
+
+[ext_resource type="PackedScene" uid="uid://dx52eislpqmy7" path="res://entities/PaginaBase.tscn" id="1_6h6kr"]
+[ext_resource type="Script" uid="uid://bq674ao4aulsi" path="res://scripts/página_4.gd" id="1_s0vhd"]
+[ext_resource type="FontFile" uid="uid://baej48sjobnwb" path="res://assets/fonts/Jersey25-Regular.ttf" id="2_3u5xa"]
+[ext_resource type="FontFile" uid="uid://b64b1xyj42ae2" path="res://assets/fonts/GoogleSansCode-VariableFont_MONO,wght.ttf" id="3_5pkvw"]
+[ext_resource type="Texture2D" uid="uid://dm2pb3m4gw8hp" path="res://assets/components/tabela.png" id="4_5pkvw"]
+[ext_resource type="Texture2D" uid="uid://bgcb58gmgykk2" path="res://assets/components/oxygen-21.svg" id="5_sb3l3"]
+[ext_resource type="Texture2D" uid="uid://cxglpvreyvmfm" path="res://assets/components/linus.png" id="7_v8tdg"]
+[ext_resource type="Texture2D" uid="uid://ij5hv4b5iqh2" path="res://assets/components/eletron.png" id="8_np5p6"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_sb3l3"]
+font = ExtResource("2_3u5xa")
+font_size = 96
+font_color = Color(0, 0, 0, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_s0vhd"]
+font = ExtResource("3_5pkvw")
+font_size = 24
+
+[sub_resource type="LabelSettings" id="LabelSettings_3u5xa"]
+font = ExtResource("3_5pkvw")
+font_size = 20
+font_color = Color(0, 0, 0, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_v8tdg"]
+font = ExtResource("2_3u5xa")
+font_size = 40
+font_color = Color(0.4117647, 0.67058825, 0.28235295, 1)
+
+[node name="Página4" type="Node2D" unique_id=930608614]
+script = ExtResource("1_s0vhd")
+
+[node name="PaginaBase" parent="." unique_id=1789224818 instance=ExtResource("1_6h6kr")]
+
+[node name="Label" type="Label" parent="PaginaBase" unique_id=2143943070]
+offset_left = 35.0
+offset_top = 39.0
+offset_right = 471.0
+offset_bottom = 136.0
+text = "Distribuição"
+label_settings = SubResource("LabelSettings_sb3l3")
+
+[node name="Label5" type="Label" parent="PaginaBase" unique_id=1444996032]
+offset_left = 597.0
+offset_top = 55.0
+offset_right = 712.0
+offset_bottom = 86.0
+text = "Página 4"
+label_settings = SubResource("LabelSettings_s0vhd")
+vertical_alignment = 2
+
+[node name="Label3" type="Label" parent="PaginaBase" unique_id=295595366]
+custom_minimum_size = Vector2(337, 240)
+offset_left = 45.0
+offset_top = 179.0
+offset_right = 452.0
+offset_bottom = 379.0
+text = "  A distribuição eletrônica organiza os elétrons em camadas e subcamadas. Cada orbital comporta até dois elétrons, e a quantidade de elétrons em cada subcamada depende dos números quânticos. Observe a tabela:"
+label_settings = SubResource("LabelSettings_3u5xa")
+horizontal_alignment = 3
+autowrap_mode = 2
+justification_flags = 162
+
+[node name="Label4" type="Label" parent="PaginaBase" unique_id=874590990]
+custom_minimum_size = Vector2(672, 120)
+offset_left = 45.0
+offset_top = 400.0
+offset_right = 717.0
+offset_bottom = 551.0
+text = "  Os elétrons ocupam primeiro as subcamadas de menor energia, garantindo maior estabilidade ao átomo. A regra de Linus Pauling representa a ordem de preenchimento das subcamadas eletrônicas, da menor para a maior energia."
+label_settings = SubResource("LabelSettings_3u5xa")
+horizontal_alignment = 3
+autowrap_mode = 2
+justification_flags = 162
+
+[node name="Label6" type="Label" parent="PaginaBase" unique_id=519676427]
+custom_minimum_size = Vector2(407, 92)
+offset_left = 331.0
+offset_top = 583.0
+offset_right = 738.0
+offset_bottom = 696.0
+text = "  Chacoalhe o dispositivo em zig-zag e veja a ordem de preenchimento de Linus e como o Oxigênio se organiza:"
+label_settings = SubResource("LabelSettings_3u5xa")
+horizontal_alignment = 3
+autowrap_mode = 2
+justification_flags = 162
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=537934378]
+position = Vector2(473.00003, 216)
+scale = Vector2(0.9015151, 0.9015151)
+texture = ExtResource("4_5pkvw")
+centered = false
+
+[node name="Sprite2D2" type="Sprite2D" parent="." unique_id=913508385]
+position = Vector2(396, 779)
+scale = Vector2(0.24291594, 0.24291599)
+texture = ExtResource("5_sb3l3")
+
+[node name="Sprite2D3" type="Sprite2D" parent="." unique_id=1155156574]
+position = Vector2(177, 706.00006)
+scale = Vector2(1.1730171, 1.1730173)
+texture = ExtResource("7_v8tdg")
+
+[node name="Sprite2D4" type="Sprite2D" parent="." unique_id=843361952]
+position = Vector2(586.9413, 750.30475)
+scale = Vector2(0.074942805, 0.07494281)
+texture = ExtResource("8_np5p6")
+
+[node name="Label12" type="Label" parent="." unique_id=1428468321]
+offset_left = 567.0
+offset_top = 694.0
+offset_right = 607.0
+offset_bottom = 735.0
+text = "x8"
+label_settings = SubResource("LabelSettings_v8tdg")
+
+[node name="Label13" type="Label" parent="." unique_id=1984254031]
+offset_left = 510.0
+offset_top = 755.0
+offset_right = 679.0
+offset_bottom = 854.0
+text = "1s² 2s² 2p⁴
+(Z = 8)"
+label_settings = SubResource("LabelSettings_v8tdg")
+horizontal_alignment = 1

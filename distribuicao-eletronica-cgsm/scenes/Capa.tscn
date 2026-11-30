@@ -74,7 +74,7 @@ offset_bottom = 947.0
 icon = ExtResource("4_2ufw1")
 flat = true
 
-[node name="Button2" type="Button" parent="Control" unique_id=1379926148]
+[node name="Button3" type="Button" parent="Control" unique_id=1379926148]
 layout_mode = 0
 offset_left = 554.0
 offset_top = 946.0

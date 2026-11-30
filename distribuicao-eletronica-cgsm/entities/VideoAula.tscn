@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://dlfhoxhfr7m4r"]
+
+[ext_resource type="Script" uid="uid://cw0dctswna3p" path="res://scripts/video_aula.gd" id="1_bvl6j"]
+[ext_resource type="VideoStream" uid="uid://dwjyg62h3k26q" path="res://assets/video/videoaula.ogv" id="2_idweh"]
+[ext_resource type="Texture2D" uid="uid://6d3m5i5hdkw2" path="res://assets/video/thumbnail.png" id="3_r4ufp"]
+
+[node name="VideoAula" type="Node2D" unique_id=1963135163]
+script = ExtResource("1_bvl6j")
+
+[node name="VideoStreamPlayer" type="VideoStreamPlayer" parent="." unique_id=1449141573]
+offset_right = 528.0
+offset_bottom = 284.0
+stream = ExtResource("2_idweh")
+expand = true
+
+[node name="Thumbnail" type="TextureButton" parent="." unique_id=803605823]
+offset_right = 528.0
+offset_bottom = 284.0
+texture_normal = ExtResource("3_r4ufp")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="PlayIcon" type="Label" parent="Thumbnail" unique_id=696690340]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 64
+text = "▶"
+horizontal_alignment = 1
+vertical_alignment = 1
