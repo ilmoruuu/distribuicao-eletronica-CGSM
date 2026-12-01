@@ -26,23 +26,27 @@ func _ready() -> void:
 		$Button.pressed.connect(proxima_pagina)
 		$Button2.pressed.connect(pagina_anterior)
 
-	# Configura o botão de narração, caso exista.
 	if has_node("Button3"):
 		$Button3.pressed.connect(alternar_narracao)
 		atualizar_botao()
 
-	# Inicia a narração da página atual.
 	var indice := _obter_indice_atual()
-	Narracao.tocar(indice)
+
+	if indice >= 1 and indice <= 4:
+		Narracao.tocar(indice - 1)
+	else:
+		Narracao.parar()
 
 
 func alternar_narracao() -> void:
 	Narracao.alternar()
-
 	atualizar_botao()
 
 	if Narracao.narracao_ativada:
-		Narracao.tocar(_obter_indice_atual())
+		var indice := _obter_indice_atual()
+
+		if indice >= 1 and indice <= 4:
+			Narracao.tocar(indice - 1)
 
 
 func atualizar_botao() -> void:

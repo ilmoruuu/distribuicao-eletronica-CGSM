@@ -4,7 +4,6 @@ extends Node
 var narracao_ativada: bool = true
 
 var audios: Array[String] = [
-	"res://assets/audios/Abertura.wav",
 	"res://assets/audios/pagina2.wav",
 	"res://assets/audios/pagina3.wav",
 	"res://assets/audios/pagina4.wav",
@@ -23,14 +22,12 @@ func _ready() -> void:
 func alternar() -> void:
 	narracao_ativada = not narracao_ativada
 
-	if narracao_ativada:
-		return
-	else:
-		audio_player.stop()
+	if not narracao_ativada:
+		parar()
 
 
 func tocar(indice: int) -> void:
-	audio_player.stop()
+	parar()
 
 	if not narracao_ativada:
 		return
@@ -47,3 +44,7 @@ func tocar(indice: int) -> void:
 
 	audio_player.stream = arquivo
 	audio_player.play()
+
+
+func parar() -> void:
+	audio_player.stop()
